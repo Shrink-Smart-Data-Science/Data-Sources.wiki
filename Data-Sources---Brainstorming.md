@@ -1,0 +1,31 @@
+Data sources used in proposal demo:
+- Individual level (e.g. addresses)
+  - Campaign contributions - proxy for general charitable giving?    
+Not sure that works, also very messy data
+  - Assisted living facilities
+  - Registered child care facilities
+  - Fire departments (total # firefighters of different types)
+  - Liquor Sales
+  - Retirement homes
+  - EMS services - national list of all EMS services (lat/long, specialty)
+  - Hospitals - national list of all hospitals w/ trauma level and # beds
+  - Schools - state list of all school buildings (public and private).    
+Use distance from center of city to each school building - closest public and private elementary/middle/high school
+
+- Zip code level data
+  - Post Offices
+
+- City level data
+  - Population
+  - Fiscal Capacity (from Biswa's information)
+  - City Budget (FY 2014 city budgets)
+  - ISTP data (for 99 cities)
+
+- County level data
+  - Child abuse
+  - Child welfare assessments
+  - TANF cases/recipients/grants
+  - Food assistance
+  - Medicaid payments
+  - Unemployment payments
+  - Retail Sales Tax by quarter
