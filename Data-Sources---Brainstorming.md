@@ -4,7 +4,7 @@ IRS | Income by zip code | https://www.irs.gov/statistics/soi-tax-stats-individu
 NCDC Storm Events DB | Database of storm events. | https://catalog.data.gov/dataset/ncdc-storm-events-database | | | May be useful for e.g. cataloging amount of damage from storms, frequency over time? | 
 Education Data | Federal Education data, reported on district and state level | https://eddataexpress.ed.gov/download | | | Drop out rates, math/science proficiency rates, poverty rates, homeless students, etc. |
 Career/Technical Education programs | Sample of public school programs, grades 11-12. | https://catalog.data.gov/dataset/career-and-technical-education-programs-in-public-school-districts-201617 | | | May not be at the right level for our purposes |
-
+|  | Building permit data | | https://data.iowa.gov/Economic-Statistics/12-Month-Backward-Moving-Avg-of-Residential-Buildi/uxrx-aqq9 | | Probably collected at the city level, but may be aggregated at the state level. Worth investigating |
 
 
 Not all data sources have to be available in both states, but as the goal is to generalize the method to other states, it would be ideal if a similar data source were available in NE. 
