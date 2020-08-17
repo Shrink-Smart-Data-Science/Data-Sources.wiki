@@ -1,6 +1,10 @@
 Data Source | Description | National Link | Iowa Link | Nebraska Link | Comments |
 ----------- | ----------- | ------------- | --------- | ------------- | -------- |
 IRS | Income by zip code | https://www.irs.gov/statistics/soi-tax-stats-individual-income-tax-statistics-zip-code-data-soi | | | Updated irregularly, 2017 is last available year. Number of returns (household proxy), number of exemptions (population proxy), adjusted gross income, dividends, etc. |
+NCDC Storm Events DB | Database of storm events. | https://catalog.data.gov/dataset/ncdc-storm-events-database | | | May be useful for e.g. cataloging amount of damage from storms, frequency over time? | 
+Education Data | Federal Education data, reported on district and state level | https://eddataexpress.ed.gov/download | | | Drop out rates, math/science proficiency rates, poverty rates, homeless students, etc. |
+Career/Technical Education programs | Sample of public school programs, grades 11-12. | https://catalog.data.gov/dataset/career-and-technical-education-programs-in-public-school-districts-201617 | | | May not be at the right level for our purposes |
+
 
 
 Not all data sources have to be available in both states, but as the goal is to generalize the method to other states, it would be ideal if a similar data source were available in NE. 
