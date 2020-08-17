@@ -1,3 +1,12 @@
+Data Source | Description | National Link | Iowa Link | Nebraska Link | Comments
+----------- | ----------- | ------------- | --------- | ------------- | --------
+IRS | Income by county | https://www.irs.gov/statistics/soi-tax-stats-county-data | | | | Updated irregularly, 2017 is last available year
+
+
+Not all data sources have to be available in both states, but as the goal is to generalize the method to other states, it would be ideal if a similar data source were available in NE. 
+
+***
+
 Data sources used in proposal demo:
 - Individual level (e.g. addresses)
   - Campaign contributions - proxy for general charitable giving?    
