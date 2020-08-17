@@ -1,6 +1,6 @@
 Data Source | Description | National Link | Iowa Link | Nebraska Link | Comments |
 ----------- | ----------- | ------------- | --------- | ------------- | -------- |
-IRS | Income by county | https://www.irs.gov/statistics/soi-tax-stats-county-data | | | Updated irregularly, 2017 is last available year |
+IRS | Income by zip code | https://www.irs.gov/statistics/soi-tax-stats-individual-income-tax-statistics-zip-code-data-soi | | | Updated irregularly, 2017 is last available year. Number of returns (household proxy), number of exemptions (population proxy), adjusted gross income, dividends, etc. |
 
 
 Not all data sources have to be available in both states, but as the goal is to generalize the method to other states, it would be ideal if a similar data source were available in NE. 
