@@ -1,1 +1,0 @@
-This sidebar will be a place for information about the raw data sources pulled from the web.
