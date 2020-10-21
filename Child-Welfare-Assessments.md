@@ -1,0 +1,14 @@
+Child Welfare Assessments
+- Source: https://data.iowa.gov/api/odata/v4/er5e-kmgq
+- Columns:
+  - year (num)
+  - fips_county_code (num)
+  - county_name (chr)
+  - dhs_service_area (chr)
+  - judicial_district (chr)
+  - disposition (chr)
+  - reports (num)
+  - unique_children (num)
+  - duplicate_children (num)
+  - county_primary_point (chr)
+- saved in MySQL db as `child_welfare_assessments`
