@@ -1,0 +1,12 @@
+Child Abuse Occurrences
+- Source: https://data.iowa.gov/api/odata/v4/mh9d-fias
+- Columns:
+  - year (num)
+  - fips_county_code (num)
+  - county_name (chr)
+  - dhs_service_area (chr)
+  - judicial_district (chr)
+  - abuse_type (chr)
+  - occurances (num)
+  - geocoded_column (chr)
+- saved in MySQL db as `child_abuse_occurrences`
