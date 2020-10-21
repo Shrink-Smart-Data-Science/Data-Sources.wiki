@@ -1,0 +1,15 @@
+Family Investment Program
+- Source: https://data.iowa.gov/api/odata/v4/79c3-mzyc
+- Columns:
+  - cy (num)     
+  - month (num) 
+  - county_name (chr) 
+  - county (num)
+  - service_area 
+  - cases (num) 
+  - recipients (num) 
+  - grants (num) 
+  - primary_county_lat (num)
+  - primary_county_long (num)    
+  - primary_county_coordinates (chr)
+- saved in MySQL db as `family_investment_program`
