@@ -1,0 +1,15 @@
+City Budget Expenditures
+- Source: https://data.iowa.gov/api/odata/v4/jy6h-2e5x
+- Columns:
+  - record_key (num)
+  - fiscal_year (num)
+  - county_code (num)
+  - county (chr)
+  - gnis_feature_id (num)
+  - city_code (num)
+  - city_name (chr)
+  - function (chr)
+  - budget (num)
+  - actual (num)
+  - primary_city_coordinates (chr)
+- saved in MySQL db as `city_budget_expenditures`
