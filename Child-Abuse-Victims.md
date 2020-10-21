@@ -1,0 +1,12 @@
+Child Abuse Victims
+- Source: https://data.iowa.gov/api/odata/v4/n84y-ufum
+- Columns:
+  - year (num)
+  - fips_county_code (num)
+  - county_name (chr)
+  - dhs_service_area (chr)
+  - judicial_district (chr)
+  - age_group (chr)
+  - victims (num)
+  - geocoded_column (chr)
+- saved in MySQL db as `child_abuse_victims`
