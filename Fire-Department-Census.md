@@ -1,0 +1,31 @@
+Fire Department Census
+- Source: https://data.iowa.gov/api/odata/v4/hv43-6ksq
+- Columns:
+  - fdid (chr)                          
+  - fire_dept_name (chr)       
+  - hq_addr1 (chr)   
+  - hq_addr2 (chr) -- contains PO Box
+  - hq_state (chr)    
+  - hq_city (chr)    
+  - hq_zip (chr) -- 5 digits and 9 digits
+  - hq_location (chr) -- coordinates            
+  - mail_addr1 (chr) 
+  - mail_addr2 (chr) -- contains PO Box 
+  - mail_po_box (chr) 
+  - mail_city (chr)
+  - mail_state (chr)
+  - mail_zip (chr) -- 5 digits and 9 digits    
+  - hq_phone (chr)       
+  - hq_fax (chr)   
+  - county (chr) 
+  - dept_type (chr)
+  - organization_type (chr)
+  - website (chr) 
+  - number_stations (num) 
+  - active_firefighters_career (num)
+  - active_firefighters_volunteer (num)
+  - active_firefighters_paid_per_call (num)
+  - non_firefighting_civilian (num)
+  - non_firefighting_volunteer (num)
+  - primary_agency_for_em (T/F)
+- saved in MySQL db as `fire_department_census`
