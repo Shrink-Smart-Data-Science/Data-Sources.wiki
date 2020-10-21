@@ -1,0 +1,14 @@
+Food Assistance Program Statistics
+- Source: https://data.iowa.gov/api/odata/v4/nqiw-f9td
+- Columns:
+  - cy (num)     
+  - month (chr) 
+  - county_name (chr) 
+  - service_area (chr) 
+  - households (num) 
+  - recipients (num) 
+  - allotments (num) 
+  - primary_county_lat (num)
+  - primary_county_long (num)                  
+  - primary_county_coordinates (chr)
+- saved in MySQL db as `food_assistance_program_statistics`
