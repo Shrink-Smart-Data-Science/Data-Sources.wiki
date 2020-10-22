@@ -1,0 +1,15 @@
+Physical and Cultural Geographic Features
+- Source: https://data.iowa.gov/api/odata/v4/uedc-2fk7
+- Columns:
+  - feature_id (num)                
+  - feature_name (chr) 
+  - feature_class (chr) 
+  - state_alpha (chr) 
+  - county_name (chr) 
+  - elev_in_m (num) 
+  - elev_in_ft (num)     
+  - map_name (chr)
+  - primary_point (chr) --coordinates 
+  - date_created (chr) 
+  - date_edited (chr)
+- saved in MySQL db as `physical_and_cultural_geographic_features`
