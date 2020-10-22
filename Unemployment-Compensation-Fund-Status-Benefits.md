@@ -1,0 +1,12 @@
+Unemployment Compensation Fund Status Benefits
+- Source: https://data.iowa.gov/api/odata/v4/bbux-m3a4
+- Columns:
+  - year (num) 
+  - first_payments (num) 
+  - final_payments (num) 
+  - average_duration (num) 
+  - exhaustion_rate (num) 
+  - weeks_compensated (num) 
+  - ui_benefits_paid (num)
+  - average_weekly_benefit (num)
+- saved in MySQL db as `unemployment_compensation_fund_status_benefits`
