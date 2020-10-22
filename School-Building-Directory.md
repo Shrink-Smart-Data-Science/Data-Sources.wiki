@@ -21,4 +21,5 @@ School Building Directory
   - phone_number (num) 
   - fax_number (num)                   
   - email_address (chr)
+  - physical_location (chr) -- coordinates
 - saved in MySQL db as `school_building_directory`
