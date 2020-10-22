@@ -1,0 +1,17 @@
+Unemployment Insurance Benefit Payments
+- Source: https://data.iowa.gov/api/odata/v4/mh9d-fias
+- Columns:
+  - month_ending (date)   
+  - county_name (chr) 
+  - benefits_paid (num) 
+  - weeks_compensated (num) 
+  - recipients (num) 
+  - first_payments (num) 
+  - final_payments (num)
+  - county_fip (num) 
+  - gnis_feature_id (num) 
+  - primary_lat_dec (num) 
+  - primary_long_dec (num)                   
+  - primary_county_coordinates (chr)
+  - sort_code (num)
+- saved in MySQL db as `unemployment_insurance_benefit_payments`
