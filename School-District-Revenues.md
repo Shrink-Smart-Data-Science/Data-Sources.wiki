@@ -1,0 +1,17 @@
+School District Revenues
+- Source: https://data.iowa.gov/api/odata/v4/pf4i-4nww
+- Columns:
+  - fiscalyear (num) 
+  - actual_reestimated_budget (chr) 
+  - aea (num) 
+  - dist (num) 
+  - de_district (num) 
+  - district_name (chr)  
+  - column_name (chr)
+  - fund (chr)                  
+  - source (chr)  
+  - amount (num) 
+  - revenues_per_pupil (num) 
+  - enrollment_category (chr)
+  - enrollment_category_number (num)
+- saved in MySQL db as `school_district_revenues`
