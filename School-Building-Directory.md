@@ -1,5 +1,5 @@
 School Building Directory
-- Source: hhttps://data.iowa.gov/api/odata/v4/spci-5thi
+- Source: https://data.iowa.gov/api/odata/v4/spci-5thi
 - Columns:
   - county_number (num)  
   - co_name (chr) 
