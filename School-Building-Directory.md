@@ -1,0 +1,24 @@
+School Building Directory
+- Source: hhttps://data.iowa.gov/api/odata/v4/spci-5thi
+- Columns:
+  - county_number (num)  
+  - co_name (chr) 
+  - aea (num) 
+  - district_nces_code (num) 
+  - district_number (num)                    
+  - district_name (chr) 
+  - school_nces_code (num)
+  - district_school_id (num)                 
+  - school_name (chr) 
+  - grade_start (chr) -- has PK, K as values  
+  - grade_end (chr) --see above     
+  - administrator (chr) 
+  - administrator_title (chr)   
+  - mailing_address (chr)
+  - po_box (num) 
+  - mailing_city (chr) 
+  - mailing_zip_code (chr) -- 5 digit and 9 digit code 
+  - phone_number (num) 
+  - fax_number (num)                   
+  - email_address (chr)
+- saved in MySQL db as `school_building_directory`
