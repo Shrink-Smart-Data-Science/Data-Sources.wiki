@@ -1,0 +1,13 @@
+Liquor Stores
+- Source: https://data.iowa.gov/api/odata/v4/ykb6-ywnd
+- Columns:
+  - store (num)                        
+  - name (chr) 
+  - store_status (chr)                   
+  - address (chr) -- contains PO Box        
+  - city (chr) 
+  - state (chr) 
+  - zipcode (chr) -- 5 digits and 9 digits
+  - store_address (chr) -- coordinates       
+  - date (chr)
+- saved in MySQL db as `liquor_stores`
