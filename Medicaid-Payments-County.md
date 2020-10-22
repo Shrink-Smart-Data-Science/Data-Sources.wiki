@@ -1,0 +1,20 @@
+Medicaid Payments County
+- Source: https://data.iowa.gov/api/odata/v4/jmyd-wk9g
+- Columns:
+  - report_as_of_date (chr)   
+  - county (chr) 
+  - county_fip (num) 
+  - gnis_feature_id (num) 
+  - medneedy_elig (num) 
+  - medneedy_recip (num) 
+  - medneedy_pmt (num)
+  - othertxix_elig (num) 
+  - othertxix_recip (num) 
+  - othertxix_pmt (num) 
+  - totaltxix_elig (num) 
+  - totaltxix_recip (num) 
+  - totaltxix_pmt (num)
+  - prim_lat_dec (num) 
+  - prim_long_dec (num)        
+  - county_primary_location (chr) -- coordinates
+- saved in MySQL db as `medicaid_payments_county`
