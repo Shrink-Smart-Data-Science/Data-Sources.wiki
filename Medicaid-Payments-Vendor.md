@@ -1,0 +1,13 @@
+Medicaid Payments Vendor
+- Source: https://data.iowa.gov/api/odata/v4/b3t9-awkp
+- Columns:
+  - report_as_of_date (chr)               
+  - provider_type (chr) 
+  - vendor_number (num)   
+  - vendor_name (chr)
+  - payment (num) 
+  - client_participation (num) 
+  - total_recipients (num)
+  - bed_hold_days (num) 
+  - other_days (num)
+- saved in MySQL db as `medicaid_payments_vendor`
