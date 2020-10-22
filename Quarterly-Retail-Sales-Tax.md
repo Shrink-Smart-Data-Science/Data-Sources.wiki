@@ -1,0 +1,16 @@
+Quarterly Retail Sales Tax
+- Source: https://data.iowa.gov/api/odata/v4/55fz-vque
+- Columns:
+  - fiscal_year (num) 
+  - quarter_ending (date) 
+  - county_number (num) 
+  - county (chr)       
+  - city (chr) 
+  - number_of_returns (num) 
+  - taxable_sales (num) 
+  - computed_tax (num)
+  - percent_of_tax (num) 
+  - fips_county_code (num) 
+  - primary_lat_dec (num) 
+  - primary_long_dec (num)
+- saved in MySQL db as `quarterly_retail_sales_tax`
