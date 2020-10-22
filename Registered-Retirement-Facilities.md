@@ -1,0 +1,12 @@
+Registered Retirement Facilities
+- Source: https://data.iowa.gov/api/odata/v4/cvnj-m3t8
+- Columns:
+  - company_name (chr)       
+  - mailing_address1 (chr) 
+  - mailing_city (chr) 
+  - mailing_state (chr) 
+  - mailing_zip (chr) -- 5 digit and 9 digit codes
+  - business_phone (chr)                
+  - business_email (chr)                    
+  - physical_location (chr) -- location coordinates
+- saved in MySQL db as `registered_retirement_facilities`
