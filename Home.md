@@ -1,1 +1,39 @@
 Welcome to the Data-Sources wiki!
+
+We've got a brainstorming list [here](Data-Sources-Brainstorming) and a list of some corresponding Nebraska data sources [here](UNO-Data-Center-Website)
+
+A template for documenting new data sources is available [here](Data-Sources-(raw))
+
+Data sources acquired so far:
+* Latitude/Longitude
+  * [Physical and Cultural Geographic Features](Physical-and-Cultural-Geographic-Features) - landmarks, churches, etc. (not complete)
+* Zip code and/or address level data
+  * [Assisted Living Facilities](Assisted-Living-Facilities)
+  * [Fire Department Census](Fire-Department-Census)
+  * [Liquor Stores](Liquor-Stores)
+  * [Registered Retirement Facilities](Registered-Retirement-Facilities) - mailing address may not be actual location of the facility
+  * [School Building Directory](School-Building-Directory) - has district but also has physical location and mailing address
+* School District
+  * [School Building Directory](School-Building-Directory) - has district but also has physical location and mailing address
+  * [School District Revenues](School-District-Revenues) by district name/number/aea
+* City level data
+  * [City Budget Expenditures](City-Budget-Expenditures)
+  * [City Budget Revenue](City-Budget-Revenue)
+* County level data
+  * Child Abuse - data also has dhs service area and judicial district, but county seems to be the smallest geographic unit
+    * [Child Abuse Occurrences](Child-Abuse-Occurrences) 
+    * [Child Abuse Victims](Child-Abuse-Victims) 
+    * [Child Welfare Assessments](Child-Welfare-Assessments)
+  * [Family Investment Program](Family-Investment-Program)
+  * [Food Assistance Program Statistics](Food-Assistance-Program-Statistics)
+  * [Medicaid Payments](Medicaid-Payments-County)
+  * [Quarterly Retail Sales Tax](Quarterly-Retail-Sales-Tax)
+  * [Unemployment Insurance Benefit Payments](Unemployment-Insurance-Benefit-Payments) - county-level payment totals
+* Unclear/missing location data
+  * [Medicaid Vendor Payments](Medicaid-Payments-Vendor) - need a table associating vendor number with address (which should be possible to get?)
+  * [Unemployment Compensation Fund Status Benefits](Unemployment-Compensation-Fund-Status-Benefits) - need to get county level statistics, which is probably a different table.
+
+Data sources to be acquired:
+* [High school Football statistics](High-School-Football) - lower priority because this year's information isn't likely to be that useful given COVID.
+* DOT Vehicle traffic statistics
+* ??? I can't remember the rest...
