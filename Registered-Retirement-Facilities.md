@@ -1,5 +1,6 @@
 Registered Retirement Facilities
 - Source: https://data.iowa.gov/api/odata/v4/cvnj-m3t8
+- [Raw Data](https://raw.githubusercontent.com/Shrink-Smart-Data-Science/Data-Sources/master/Data/retirement_homes.csv)
 - [Summarized Data](https://raw.githubusercontent.com/Shrink-Smart-Data-Science/Data-Sources/master/Data/retirement_home_zip.csv)
 - Columns:
   - company_name (chr)       
