@@ -1,5 +1,6 @@
 Fire Department Census
 - Source: https://data.iowa.gov/api/odata/v4/hv43-6ksq
+- [Summarized Data](https://raw.githubusercontent.com/Shrink-Smart-Data-Science/Data-Sources/master/Data/fire_dept.csv)
 - Columns:
   - fdid (chr)                          
   - fire_dept_name (chr)       
