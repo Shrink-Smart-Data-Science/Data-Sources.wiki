@@ -1,5 +1,6 @@
 Child Abuse Victims
 - Source: https://data.iowa.gov/api/odata/v4/n84y-ufum
+- [Summarized Data](https://raw.githubusercontent.com/Shrink-Smart-Data-Science/Data-Sources/master/Data/child_abuse_county_age_group.csv)
 - Columns:
   - year (num)
   - fips_county_code (num)
