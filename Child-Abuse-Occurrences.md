@@ -1,5 +1,6 @@
 Child Abuse Occurrences
 - Source: https://data.iowa.gov/api/odata/v4/mh9d-fias
+- [Summarized data](https://raw.githubusercontent.com/Shrink-Smart-Data-Science/Data-Sources/master/Data/child_abuse_county.csv)
 - Columns:
   - year (num)
   - fips_county_code (num)
