@@ -1,5 +1,6 @@
 Registered Retirement Facilities
 - Source: https://data.iowa.gov/api/odata/v4/cvnj-m3t8
+- [Summarized Data](https://raw.githubusercontent.com/Shrink-Smart-Data-Science/Data-Sources/master/Data/retirement_home_zip.csv)
 - Columns:
   - company_name (chr)       
   - mailing_address1 (chr) 
@@ -10,3 +11,5 @@ Registered Retirement Facilities
   - business_email (chr)                    
   - physical_location (chr) -- location coordinates
 - saved in MySQL db as `registered_retirement_facilities`
+
+We may need to aggregate this as # beds, if we can get the information from some other source. It would be more useful that way, at least. 
