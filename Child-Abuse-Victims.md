@@ -11,3 +11,4 @@ Child Abuse Victims
   - victims (num)
   - geocoded_column (chr)
 - saved in MySQL db as `child_abuse_victims`
+- _Data last updated on May 14, 2020_
