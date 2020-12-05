@@ -13,3 +13,4 @@ City Budget Expenditures
   - actual (num)
   - primary_city_coordinates (chr)
 - saved in MySQL db as `city_budget_expenditures`
+- _Data last updated on August 21, 2020_
