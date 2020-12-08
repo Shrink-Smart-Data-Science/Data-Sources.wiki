@@ -1,0 +1,34 @@
+Assessed Property Values
+- Source: https://data.iowa.gov/api/odata/v4/p8sk-8ig7
+- [Summarized data](https://raw.githubusercontent.com/Shrink-Smart-Data-Science/Data-Sources/master/Data/assessed_property_values.csv)
+- Columns: 
+  - tday_id (chr)
+  - assessment_year (num)
+  - tax_district_code (chr)
+  - district_name (chr)
+  - county_fip (chr)
+  - city_fip (chr)
+  - city_name (chr)
+  - co_subdivision_fip (chr) -- incomplete
+  - township_name (chr)
+  - school_district_name (chr)
+  - property_type (chr)
+  - residential (num)
+  - ag_land (num)
+  - ag_building (num)
+  - commercial (num)
+  - industrial (num)
+  - reimb_ind_m_e_computers (num)
+  - non_reimb_ind_m_e_computers (num)
+  - rail (num)
+  - utilities_w_o_g_e (num)
+  - other (num)
+  - gross_w_o_g_e (num)
+  - net_w_o_g_e (num)
+  - gas_electric (num)
+  - open_spaces (num)
+  - prim_lat_dec (num) 
+  - prim_long_dec (num)         
+  - tax_district_location (chr) -- coordinates
+- saved in MySQL db as `assessed_property_values`
+- _Data last updated on August 13, 2020_
