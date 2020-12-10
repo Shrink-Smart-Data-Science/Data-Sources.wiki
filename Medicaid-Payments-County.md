@@ -17,4 +17,8 @@ Medicaid Payments County
   - prim_lat_dec (num) 
   - prim_long_dec (num)        
   - county_primary_location (chr) -- coordinates
+- Temporal information within the data:
+  - Minimum Report Date: 2011-01-31
+  - Maximum Report Date: 2020-11-30
 - saved in MySQL db as `medicaid_payments_county`
+- _Data last updated on December 1, 2020_
