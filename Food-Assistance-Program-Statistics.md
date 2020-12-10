@@ -12,3 +12,7 @@ Food Assistance Program Statistics
   - primary_county_long (num)                  
   - primary_county_coordinates (chr)
 - saved in MySQL db as `food_assistance_program_statistics`
+- Temporal information:
+  - Minimum fiscal year: 2011
+  - Maximum fiscal year: 2020
+- _Data last updated on November 18,2020_
