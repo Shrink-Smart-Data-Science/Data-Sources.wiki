@@ -14,4 +14,8 @@ Unemployment Insurance Benefit Payments
   - primary_long_dec (num)                   
   - primary_county_coordinates (chr)
   - sort_code (num)
+- Temporal information within the data:
+  - Minimum Month Ending: 2000-01-31
+  - Maximum Month Ending: 2020-11-30
 - saved in MySQL db as `unemployment_insurance_benefit_payments`
+- _Data last updated on December 1, 2020_
