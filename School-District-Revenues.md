@@ -14,4 +14,8 @@ School District Revenues
   - revenues_per_pupil (num) 
   - enrollment_category (chr)
   - enrollment_category_number (num)
+- Temporal information within the data:
+  - Minimum Fiscal Year: 2017
+  - Maximum Fiscal Year: 2020
 - saved in MySQL db as `school_district_revenues`
+- _Data last updated on August 15, 2019_
