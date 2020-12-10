@@ -34,4 +34,7 @@ City Budget Revenue
   - total_actual (num)
   - primary_city_coordinates (chr)
 - saved in MySQL db as `city_budget_revenue`
+- Temporal information:
+  - Minimum fiscal year: 2007
+  - Maximum fiscal year: 2021
 - _Data last updated on August 19, 2020_
