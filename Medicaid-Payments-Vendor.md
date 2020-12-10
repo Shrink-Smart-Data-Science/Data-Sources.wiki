@@ -10,4 +10,8 @@ Medicaid Payments Vendor
   - total_recipients (num)
   - bed_hold_days (num) 
   - other_days (num)
+- Temporal information within the data:
+  - Minimum Report Date: 2011-07-31
+  - Maximum Report Date: 2020-11-30
 - saved in MySQL db as `medicaid_payments_vendor`
+- _Data last updated on December 1, 2020_
