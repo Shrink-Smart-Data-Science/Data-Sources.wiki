@@ -33,8 +33,8 @@ City Budget Revenue
   - proceeds_of_capital_asset_sales_actual (num)
   - total_actual (num)
   - primary_city_coordinates (chr)
-- saved in MySQL db as `city_budget_revenue`
-- Temporal information:
+- Temporal information within the data:
   - Minimum fiscal year: 2007
   - Maximum fiscal year: 2021
+- saved in MySQL db as `city_budget_revenue`
 - _Data last updated on August 19, 2020_
