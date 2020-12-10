@@ -9,4 +9,8 @@ Unemployment Compensation Fund Status Benefits
   - weeks_compensated (num) 
   - ui_benefits_paid (num)
   - average_weekly_benefit (num)
+- Temporal information within the data:
+  - Minimum Year: 1980
+  - Maximum Year: 2019
 - saved in MySQL db as `unemployment_compensation_fund_status_benefits`
+- _Data last updated on January 22, 2020_
