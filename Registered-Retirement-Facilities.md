@@ -11,6 +11,8 @@ Registered Retirement Facilities
   - business_phone (chr)                
   - business_email (chr)                    
   - physical_location (chr) -- location coordinates
+- Temporal information within the data: n/a
 - saved in MySQL db as `registered_retirement_facilities`
+- _Data last updated on October 27, 2020_
 
 We may need to aggregate this as # beds, if we can get the information from some other source. It would be more useful that way, at least. 
