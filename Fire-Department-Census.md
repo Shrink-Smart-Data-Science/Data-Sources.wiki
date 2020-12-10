@@ -31,3 +31,5 @@ Fire Department Census
   - non_firefighting_volunteer (num)
   - primary_agency_for_em (T/F)
 - saved in MySQL db as `fire_department_census`
+- Temporal information: N/A
+- _Data lasted updated on December 1, 2020_
