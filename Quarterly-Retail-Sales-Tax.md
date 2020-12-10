@@ -13,4 +13,8 @@ Quarterly Retail Sales Tax
   - fips_county_code (num) 
   - primary_lat_dec (num) 
   - primary_long_dec (num)
+- Temporal information within the data:
+  - Minimum Fiscal Year: 2012
+  - Maximum Fiscal Year: 2020
 - saved in MySQL db as `quarterly_retail_sales_tax`
+- _Data last updated on October 28, 2020_
