@@ -10,8 +10,8 @@ Child Abuse Occurrences
   - abuse_type (chr)
   - occurances (num)
   - geocoded_column (chr)
-- saved in MySQL db as `child_abuse_occurrences`
 - Temporal information within the data:
   - Minimum year: 2004
   - Maximum year: 2019
+- saved in MySQL db as `child_abuse_occurrences`
 - _Data last updated on May 14, 2020_
