@@ -22,4 +22,6 @@ School Building Directory
   - fax_number (num)                   
   - email_address (chr)
   - physical_location (chr) -- coordinates
+- Temporal information within the data: n/a
 - saved in MySQL db as `school_building_directory`
+- _Data last updated on October 31, 2019_
