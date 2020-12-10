@@ -18,7 +18,6 @@ Assisted Living Facilities
   - state (chr)
   - zip (chr) (mix of zip-5, zip-9)
 - duplicated columns (from api?) and missing GPS information. Addresses are sometimes PO Box.
-
 - Temporal information within the data: n/a
 - saved in MySQL db as `assisted_living`
 - _Data last updated on June 7, 2019_
