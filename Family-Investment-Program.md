@@ -12,8 +12,8 @@ Family Investment Program
   - primary_county_lat (num)
   - primary_county_long (num)    
   - primary_county_coordinates (chr)
-- saved in MySQL db as `family_investment_program`
-- Temporal information:
+- Temporal information within the data:
   - Minimum calendar year: 2011
   - Maximum calendar year: 2020
+- saved in MySQL db as `family_investment_program`
 - _Data last updated on November 18, 2020_
