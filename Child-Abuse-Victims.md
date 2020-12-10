@@ -10,8 +10,8 @@ Child Abuse Victims
   - age_group (chr)
   - victims (num)
   - geocoded_column (chr)
-- saved in MySQL db as `child_abuse_victims`
-- Temporal information:
+- Temporal information within the data:
   - Minimum year: 2004
   - Maximum year: 2019
+- saved in MySQL db as `child_abuse_victims`
 - _Data last updated on May 14, 2020_
