@@ -13,4 +13,10 @@ Physical and Cultural Geographic Features
   - primary_point (chr) --coordinates 
   - date_created (chr) 
   - date_edited (chr)
+- Temporal information within the data:
+  - Minimum Date Created: 1970-03-09
+  - Maximum Date Created: 2020-08-13
+  - Minimum Date Edited: 2006-02-14
+  - Maximum Date Edited: 2020-10-21
 - saved in MySQL db as `physical_and_cultural_geographic_features`
+- _Data last updated on November 18, 2020_
