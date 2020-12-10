@@ -11,3 +11,5 @@ Liquor Stores
   - store_address (chr) -- coordinates       
   - date (chr)
 - saved in MySQL db as `liquor_stores`
+- Temporal information: N/A
+- _Data last updated on December 1,2020_
