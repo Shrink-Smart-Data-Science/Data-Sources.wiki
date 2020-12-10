@@ -12,8 +12,8 @@ Child Welfare Assessments
   - unique_children (num)
   - duplicate_children (num)
   - county_primary_point (chr)
-- saved in MySQL db as `child_welfare_assessments`
-- Temporal information:
+- Temporal information within the data:
   - Minimum year: 2004
   - Maximum year: 2019
+- saved in MySQL db as `child_welfare_assessments`
 - _Data last updated on May 14, 2020_
