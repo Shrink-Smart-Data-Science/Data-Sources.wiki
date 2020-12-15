@@ -13,4 +13,5 @@
   - long (num) --coordinate point
 - saved in MySQL db as `physical_and_cultural_geographic_features`
 - _Data last updated on November 18, 2020_
+
 We may want to calculate out for each city the distance to the nearest post office. We may also want to add in services e.g. boxes, passports, etc. to calculate distance to these other service options.
