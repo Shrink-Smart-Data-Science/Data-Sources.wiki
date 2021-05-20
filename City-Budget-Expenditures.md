@@ -16,4 +16,4 @@ City Budget Expenditures
   - Minimum fiscal year: 2007
   - Maximum fiscal year: 2021
 - saved in MySQL db as `city_budget_expenditures`
-- _Data last updated on August 21, 2020_
+- _Data last updated on May 18, 2021_
