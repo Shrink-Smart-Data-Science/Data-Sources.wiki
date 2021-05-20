@@ -17,4 +17,4 @@ Quarterly Retail Sales Tax
   - Minimum Fiscal Year: 2012
   - Maximum Fiscal Year: 2020
 - saved in MySQL db as `quarterly_retail_sales_tax`
-- _Data last updated on October 28, 2020_
+- _Data last updated on May 18, 2021_
