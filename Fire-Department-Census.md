@@ -32,4 +32,4 @@ Fire Department Census
   - primary_agency_for_em (T/F)
 - Temporal information within the data: N/A
 - saved in MySQL db as `fire_department_census`
-- _Data lasted updated on December 1, 2020_
+- _Data lasted updated on May 18, 2021_
