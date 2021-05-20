@@ -37,4 +37,4 @@ City Budget Revenue
   - Minimum fiscal year: 2007
   - Maximum fiscal year: 2021
 - saved in MySQL db as `city_budget_revenue`
-- _Data last updated on August 19, 2020_
+- _Data last updated on May 18, 2021_
