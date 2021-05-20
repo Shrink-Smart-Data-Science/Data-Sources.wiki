@@ -13,4 +13,4 @@ Unemployment Compensation Fund Status Benefits
   - Minimum Year: 1980
   - Maximum Year: 2019
 - saved in MySQL db as `unemployment_compensation_fund_status_benefits`
-- _Data last updated on January 22, 2020_
+- _Data last updated on May 18, 2021_
