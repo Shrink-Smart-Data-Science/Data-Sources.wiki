@@ -21,4 +21,4 @@ Medicaid Payments County
   - Minimum Report Date: 2011-01-31
   - Maximum Report Date: 2020-11-30
 - saved in MySQL db as `medicaid_payments_county`
-- _Data last updated on December 1, 2020_
+- _Data last updated on May 18, 2021_
