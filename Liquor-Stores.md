@@ -12,4 +12,4 @@ Liquor Stores
   - date (chr)
 - saved in MySQL db as `liquor_stores`
 - Temporal information within the data: N/A
-- _Data last updated on December 1,2020_
+- _Data last updated on May 18,2021_
