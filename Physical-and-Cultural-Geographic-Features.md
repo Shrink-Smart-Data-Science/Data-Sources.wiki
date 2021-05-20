@@ -19,4 +19,4 @@ Physical and Cultural Geographic Features
   - Minimum Date Edited: 2006-02-14
   - Maximum Date Edited: 2020-10-21
 - saved in MySQL db as `physical_and_cultural_geographic_features`
-- _Data last updated on November 18, 2020_
+- _Data last updated on May 18, 2021_
