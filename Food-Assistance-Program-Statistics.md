@@ -15,4 +15,4 @@ Food Assistance Program Statistics
   - Minimum calendar year: 2011
   - Maximum calendar year: 2020
 - saved in MySQL db as `food_assistance_program_statistics`
-- _Data last updated on November 18,2020_
+- _Data last updated on May 18,2021_
