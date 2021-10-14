@@ -1,6 +1,6 @@
 Assessed Property Values
 - Source: https://data.iowa.gov/api/odata/v4/p8sk-8ig7
-- [Summarized data](https://raw.githubusercontent.com/Shrink-Smart-Data-Science/Data-Sources/master/Data/assessed_property_values.csv)
+- [Summarized data](https://raw.githubusercontent.com/Shrink-Smart-Data-Science/Data-Sources/master/Data/IowaGov/assessed_property_values.csv)
 - Columns: 
   - tday_id (chr)
   - assessment_year (num)
