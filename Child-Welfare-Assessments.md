@@ -1,6 +1,6 @@
 Child Welfare Assessments
 - Source: https://data.iowa.gov/api/odata/v4/er5e-kmgq
-- [Summarized Data](https://raw.githubusercontent.com/Shrink-Smart-Data-Science/Data-Sources/master/Data/child_welfare_assessments.csv)
+- [Summarized Data](https://raw.githubusercontent.com/Shrink-Smart-Data-Science/Data-Sources/master/Data/IowaGov/child_welfare_assessments.csv)
 - Columns:
   - year (num)
   - fips_county_code (num)
