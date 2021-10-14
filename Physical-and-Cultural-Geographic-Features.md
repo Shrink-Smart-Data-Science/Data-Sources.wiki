@@ -1,6 +1,6 @@
 Physical and Cultural Geographic Features
 - Source: https://data.iowa.gov/api/odata/v4/uedc-2fk7
-- [Raw Data](https://raw.githubusercontent.com/Shrink-Smart-Data-Science/Data-Sources/master/Data/physical_cultural_geographic_features.csv)
+- [Raw Data](https://raw.githubusercontent.com/Shrink-Smart-Data-Science/Data-Sources/master/Data/IowaGov/physical_cultural_geographic_features.csv)
 - Columns:
   - feature_id (num)                
   - feature_name (chr) 
