@@ -1,6 +1,6 @@
 Assisted Living Facilities
 - Source: https://data.iowa.gov/api/odata/v4/67aj-bdft
-- [Summarized data](https://raw.githubusercontent.com/Shrink-Smart-Data-Science/Data-Sources/master/Data/assisted_living_zip.csv)
+- [Summarized data](https://raw.githubusercontent.com/Shrink-Smart-Data-Science/Data-Sources/master/Data/IowaGov/assisted_living_zip.csv)
 - Columns:
   - program_name (chr)
   - dementia_specific (yes/no)
