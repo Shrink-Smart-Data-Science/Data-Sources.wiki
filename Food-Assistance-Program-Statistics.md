@@ -1,5 +1,5 @@
 Food Assistance Program Statistics
-- Source: https://data.iowa.gov/api/odata/v4/nqiw-f9td
+- Source: https://data.iowa.gov/Economic-Supports/Iowa-Food-Assistance-Program-Statistics-by-Month-a/nqiw-f9td
 - Columns:
   - cy (num)     
   - month (chr) 
@@ -15,4 +15,5 @@ Food Assistance Program Statistics
   - Minimum calendar year: 2011
   - Maximum calendar year: 2020
 - saved in MySQL db as `food_assistance_program_statistics`
+- API Source: https://data.iowa.gov/api/odata/v4/nqiw-f9td
 - _Data last updated on May 18,2021_
