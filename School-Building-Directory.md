@@ -1,5 +1,5 @@
 School Building Directory
-- Source: https://data.iowa.gov/api/odata/v4/spci-5thi
+- Source: https://data.iowa.gov/Primary-Secondary-Ed/Iowa-School-Building-Directory/spci-5thi
 - Columns:
   - county_number (num)  
   - co_name (chr) 
@@ -24,4 +24,5 @@ School Building Directory
   - physical_location (chr) -- coordinates
 - Temporal information within the data: n/a
 - saved in MySQL db as `school_building_directory`
+- API Source: https://data.iowa.gov/api/odata/v4/spci-5thi
 - _Data last updated on October 31, 2019_
