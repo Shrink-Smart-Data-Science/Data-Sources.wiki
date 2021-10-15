@@ -1,5 +1,5 @@
 Child Abuse Victims
-- Source: https://data.iowa.gov/api/odata/v4/n84y-ufum
+- Source: https://data.iowa.gov/Child-Adult-Welfare/Iowa-Child-Abuse-Victims-by-Year-County-and-Age-Gr/n84y-ufum
 - [Summarized Data](https://raw.githubusercontent.com/Shrink-Smart-Data-Science/Data-Sources/master/Data/IowaGov/child_abuse_county_age_group.csv)
 - Columns:
   - year (num)
@@ -14,4 +14,5 @@ Child Abuse Victims
   - Minimum year: 2004
   - Maximum year: 2019
 - saved in MySQL db as `child_abuse_victims`
+- API Source: https://data.iowa.gov/api/odata/v4/n84y-ufum
 - _Data last updated on May 18, 2021_
