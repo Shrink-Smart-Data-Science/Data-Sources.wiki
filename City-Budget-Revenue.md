@@ -1,5 +1,5 @@
 City Budget Revenue
-- Source: https://data.iowa.gov/api/odata/v4/bzed-t5zc
+- Source: https://data.iowa.gov/Local-Government-Finance/City-Budget-and-Actual-Revenue/bzed-t5zc
 - Columns:
   - fiscal_year (num)
   - gnis_feature_id (num)
@@ -37,4 +37,5 @@ City Budget Revenue
   - Minimum fiscal year: 2007
   - Maximum fiscal year: 2021
 - saved in MySQL db as `city_budget_revenue`
+- API Source: https://data.iowa.gov/api/odata/v4/bzed-t5zc
 - _Data last updated on May 18, 2021_
