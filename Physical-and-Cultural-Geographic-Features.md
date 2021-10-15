@@ -1,5 +1,5 @@
 Physical and Cultural Geographic Features
-- Source: https://data.iowa.gov/api/odata/v4/uedc-2fk7
+- Source: https://data.iowa.gov/Physical-Geography/Iowa-Physical-and-Cultural-Geographic-Features/uedc-2fk7
 - [Raw Data](https://raw.githubusercontent.com/Shrink-Smart-Data-Science/Data-Sources/master/Data/IowaGov/physical_cultural_geographic_features.csv)
 - Columns:
   - feature_id (num)                
@@ -19,4 +19,5 @@ Physical and Cultural Geographic Features
   - Minimum Date Edited: 2006-02-14
   - Maximum Date Edited: 2020-10-21
 - saved in MySQL db as `physical_and_cultural_geographic_features`
+- API Source: https://data.iowa.gov/api/odata/v4/uedc-2fk7
 - _Data last updated on May 18, 2021_
