@@ -1,5 +1,5 @@
 Unemployment Insurance Benefit Payments
-- Source: https://data.iowa.gov/api/odata/v4/aeyn-twxp
+- Source: https://data.iowa.gov/Economic-Statistics/Iowa-Unemployment-Insurance-Benefit-Payments-and-R/aeyn-twxp
 - Columns:
   - month_ending (date)   
   - county_name (chr) 
@@ -18,4 +18,5 @@ Unemployment Insurance Benefit Payments
   - Minimum Month Ending: 2000-01-31
   - Maximum Month Ending: 2020-11-30
 - saved in MySQL db as `unemployment_insurance_benefit_payments`
+- API Source: https://data.iowa.gov/api/odata/v4/aeyn-twxp
 - _Data last updated on December 1, 2020_
