@@ -1,5 +1,5 @@
 Assisted Living Facilities
-- Source: https://data.iowa.gov/api/odata/v4/67aj-bdft
+- Source: https://data.iowa.gov/Health-Providers-Services/Assisted-Living-Programs-in-Iowa/67aj-bdft
 - [Summarized data](https://raw.githubusercontent.com/Shrink-Smart-Data-Science/Data-Sources/master/Data/IowaGov/assisted_living_zip.csv)
 - Columns:
   - program_name (chr)
@@ -19,5 +19,6 @@ Assisted Living Facilities
   - zip (chr) (mix of zip-5, zip-9)
 - duplicated columns (from api?) and missing GPS information. Addresses are sometimes PO Box.
 - Temporal information within the data: n/a
+- API Source: https://data.iowa.gov/api/odata/v4/67aj-bdft
 - saved in MySQL db as `assisted_living`
 - _Data last updated on June 7, 2019_
