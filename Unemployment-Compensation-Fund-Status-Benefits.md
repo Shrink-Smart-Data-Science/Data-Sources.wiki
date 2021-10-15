@@ -1,5 +1,5 @@
 Unemployment Compensation Fund Status Benefits
-- Source: https://data.iowa.gov/api/odata/v4/bbux-m3a4
+- Source: https://data.iowa.gov/Workforce/Iowa-Unemployment-Compensation-Fund-Status-Benefit/bbux-m3a4
 - Columns:
   - year (num) 
   - first_payments (num) 
@@ -13,4 +13,5 @@ Unemployment Compensation Fund Status Benefits
   - Minimum Year: 1980
   - Maximum Year: 2019
 - saved in MySQL db as `unemployment_compensation_fund_status_benefits`
+- API Source: https://data.iowa.gov/api/odata/v4/bbux-m3a4
 - _Data last updated on May 18, 2021_
