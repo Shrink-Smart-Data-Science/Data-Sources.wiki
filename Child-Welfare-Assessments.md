@@ -1,5 +1,5 @@
 Child Welfare Assessments
-- Source: https://data.iowa.gov/api/odata/v4/er5e-kmgq
+- Source: https://data.iowa.gov/Child-Adult-Welfare/Iowa-Child-Welfare-Assessments-by-Disposition-Coun/er5e-kmgq
 - [Summarized Data](https://raw.githubusercontent.com/Shrink-Smart-Data-Science/Data-Sources/master/Data/IowaGov/child_welfare_assessments.csv)
 - Columns:
   - year (num)
@@ -16,4 +16,5 @@ Child Welfare Assessments
   - Minimum year: 2004
   - Maximum year: 2019
 - saved in MySQL db as `child_welfare_assessments`
+- API Source: https://data.iowa.gov/api/odata/v4/er5e-kmgq
 - _Data last updated on May 18, 2021_
