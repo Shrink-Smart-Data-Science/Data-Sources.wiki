@@ -1,5 +1,5 @@
 Medicaid Payments Vendor
-- Source: https://data.iowa.gov/api/odata/v4/b3t9-awkp
+- Source: https://data.iowa.gov/Health-Insurance/Iowa-Medicaid-Payments-Recipients-by-Month-and-Ven/b3t9-awkp
 - Columns:
   - report_as_of_date (chr)               
   - provider_type (chr) 
@@ -14,4 +14,5 @@ Medicaid Payments Vendor
   - Minimum Report Date: 2011-07-31
   - Maximum Report Date: 2020-11-30
 - saved in MySQL db as `medicaid_payments_vendor`
+- API Source: https://data.iowa.gov/api/odata/v4/b3t9-awkp
 - _Data last updated on May 18, 2021_
