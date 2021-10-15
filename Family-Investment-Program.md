@@ -1,5 +1,5 @@
 Family Investment Program
-- Source: https://data.iowa.gov/api/odata/v4/79c3-mzyc
+- Source: https://data.iowa.gov/Economic-Supports/Iowa-Family-Investment-Program-Recipients-and-Gran/79c3-mzyc
 - Columns:
   - cy (num)     
   - month (num) 
@@ -16,4 +16,5 @@ Family Investment Program
   - Minimum calendar year: 2011
   - Maximum calendar year: 2020
 - saved in MySQL db as `family_investment_program`
+- API Source: https://data.iowa.gov/api/odata/v4/79c3-mzyc
 - _Data last updated on May 18, 2021_
