@@ -1,5 +1,5 @@
 Liquor Stores
-- Source: https://data.iowa.gov/api/odata/v4/ykb6-ywnd
+- Source: https://data.iowa.gov/Regulation/Iowa-Liquor-Stores/ykb6-ywnd
 - Columns:
   - store (num)                        
   - name (chr) 
@@ -12,4 +12,5 @@ Liquor Stores
   - date (chr)
 - saved in MySQL db as `liquor_stores`
 - Temporal information within the data: N/A
+- API Source: https://data.iowa.gov/api/odata/v4/ykb6-ywnd
 - _Data last updated on May 18,2021_
