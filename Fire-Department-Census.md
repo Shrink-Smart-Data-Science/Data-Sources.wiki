@@ -1,5 +1,5 @@
 Fire Department Census
-- Source: https://data.iowa.gov/api/odata/v4/hv43-6ksq
+- Source: https://data.iowa.gov/Emergency-Management/Iowa-Fire-Department-Census/hv43-6ksq
 - [Summarized Data](https://raw.githubusercontent.com/Shrink-Smart-Data-Science/Data-Sources/master/Data/fire_dept_zip.csv)
 - [Full Data](https://raw.githubusercontent.com/Shrink-Smart-Data-Science/Data-Sources/master/Data/IowaGov/fire_dept.csv)
 - Columns:
@@ -32,4 +32,5 @@ Fire Department Census
   - primary_agency_for_em (T/F)
 - Temporal information within the data: N/A
 - saved in MySQL db as `fire_department_census`
+- API Source: https://data.iowa.gov/api/odata/v4/hv43-6ksq
 - _Data lasted updated on May 18, 2021_
