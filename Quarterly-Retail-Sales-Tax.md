@@ -1,5 +1,5 @@
 Quarterly Retail Sales Tax
-- Source: https://data.iowa.gov/api/odata/v4/55fz-vque
+- Source: https://data.iowa.gov/Taxes-Tax-Credits/Quarterly-Retail-Sales-Tax-Data-by-County-and-City/55fz-vque
 - Columns:
   - fiscal_year (num) 
   - quarter_ending (date) 
@@ -17,4 +17,5 @@ Quarterly Retail Sales Tax
   - Minimum Fiscal Year: 2012
   - Maximum Fiscal Year: 2020
 - saved in MySQL db as `quarterly_retail_sales_tax`
+- API Source: https://data.iowa.gov/api/odata/v4/55fz-vque
 - _Data last updated on May 18, 2021_
