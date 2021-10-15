@@ -1,5 +1,5 @@
 School District Revenues
-- Source: https://data.iowa.gov/api/odata/v4/pf4i-4nww
+- Source: https://data.iowa.gov/School-Finance/Iowa-School-District-Revenues-by-Fiscal-Year/pf4i-4nww
 - Columns:
   - fiscalyear (num) 
   - actual_reestimated_budget (chr) 
@@ -18,4 +18,5 @@ School District Revenues
   - Minimum Fiscal Year: 2017
   - Maximum Fiscal Year: 2020
 - saved in MySQL db as `school_district_revenues`
+- API Source: https://data.iowa.gov/api/odata/v4/pf4i-4nww
 - _Data last updated on August 15, 2019_
