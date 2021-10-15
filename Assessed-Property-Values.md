@@ -1,5 +1,6 @@
 Assessed Property Values
-- Source: https://data.iowa.gov/api/odata/v4/p8sk-8ig7
+- Source: https://data.iowa.gov/Property-Assessment-Levy/Iowa-Assessed-Property-Values-By-Tax-District-and-/p8sk-8ig7
+- API Web Source: https://data.iowa.gov/api/odata/v4/p8sk-8ig7
 - [Summarized data](https://raw.githubusercontent.com/Shrink-Smart-Data-Science/Data-Sources/master/Data/IowaGov/assessed_property_values.csv)
 - Columns: 
   - tday_id (chr)
