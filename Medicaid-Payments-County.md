@@ -1,5 +1,5 @@
 Medicaid Payments County
-- Source: https://data.iowa.gov/api/odata/v4/jmyd-wk9g
+- Source: https://data.iowa.gov/Health-Insurance/Iowa-Medicaid-Payments-Recipients-by-Month-and-Cou/jmyd-wk9g
 - Columns:
   - report_as_of_date (chr)   
   - county (chr) 
@@ -21,4 +21,5 @@ Medicaid Payments County
   - Minimum Report Date: 2011-01-31
   - Maximum Report Date: 2020-11-30
 - saved in MySQL db as `medicaid_payments_county`
+- API Source: https://data.iowa.gov/api/odata/v4/jmyd-wk9g
 - _Data last updated on May 18, 2021_
