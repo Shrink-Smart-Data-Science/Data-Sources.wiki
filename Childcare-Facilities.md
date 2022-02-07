@@ -27,10 +27,30 @@ Childcare Facilities
 
 Childcare Facilities (Clean)
 
+* Source: same as above but also 
 * Columns:
-  * 
+  * id (num)
+  * name (chr)
+  * type (chr)
+  * capacity (num)
+  * rating (num)
+  * IS ACTIVE CCAProvider (chr)
+  * street (chr)
+  * GEOID_P (chr)
+  * zip (num)
+  * location (chr)
 * Cleaning operations:
-  * 
+  * Reconcile "PROVIDER LOCATION ADDRESS #1" and "PROVIDER LOCATION ADDRESS #2" fields into new "street" field
+  * Rename columns:
+    * "id" = "DHS PROVIDER ID", 
+    * "name" = "PROVIDER BUSINESS NAME"
+    * "type" = "PROVIDER TYPE"
+    * "capacity" = "PROVIDER CAPACITY"
+    * "rating" = "PROVIDER QRS RATING"
+    * "place" = "COMMUNITY", "zip" = "PROVIDER ZIP CODE"
+  * place: fixed typos and homogenized prefixes (e.g., Mt vs Mount)
+  * street: fixed typos in preparation for geocoding
+  * location: geocoded (i.e., lat/lng) version of street
 * Saved in MySQL as `childcare_facilities_clean`
 
 
