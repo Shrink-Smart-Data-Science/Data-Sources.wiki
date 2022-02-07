@@ -8,6 +8,7 @@ Data sources acquired so far:
 * Latitude/Longitude
   * [Physical and Cultural Geographic Features](Physical-and-Cultural-Geographic-Features) - landmarks, churches, etc. (not complete)
     * [Post Offices](Post-Offices)
+  * Childcare Facilities
 * Zip code and/or address level data
   * [Assisted Living Facilities](Assisted-Living-Facilities)
   * [Fire Department Census](Fire-Department-Census)
