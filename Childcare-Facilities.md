@@ -27,7 +27,9 @@ Childcare Facilities
 
 Childcare Facilities (Clean)
 
-* Source: same as above but also 
+* Sources:
+  * Same as above
+  * https://childcarecenter.us/ for some missing capacity numbers
 * Columns:
   * id (num)
   * name (chr)
@@ -36,7 +38,7 @@ Childcare Facilities (Clean)
   * rating (num)
   * IS ACTIVE CCAProvider (chr)
   * street (chr)
-  * GEOID_P (chr)
+  * GEOID_P (chr) (i.e., city FIPS code) (city unique identifier)
   * zip (num)
   * location (chr)
 * Cleaning operations:
@@ -58,3 +60,7 @@ Childcare Facilities (Clean)
 ***
 
 Childcare Facilities (Imputed)
+
+* Imputed columns:
+  * capacity: any `NA` entries remaining were imputed with mean response of gaussian additive model on log population
+* Saved in MySQL as `childcare_facilities_clean_imp`
