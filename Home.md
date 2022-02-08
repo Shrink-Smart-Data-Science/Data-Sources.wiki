@@ -15,7 +15,7 @@ Data sources acquired so far:
   * [Liquor Stores](Liquor-Stores)
   * [Registered Retirement Facilities](Registered-Retirement-Facilities) - mailing address may not be actual location of the facility
   * [School Building Directory](School-Building-Directory) - has district but also has physical location and mailing address
-* Zip code and/or address level
+* Zip code level
   * ZIP Codes Business Patterns (ZBP)
 * City level
   * American Community Survey (ACS), Iowa — select variables
@@ -43,14 +43,16 @@ Data sources acquired so far:
   * [Medicaid Payments](Medicaid-Payments-County)
   * [Quarterly Retail Sales Tax](Quarterly-Retail-Sales-Tax)
   * [Unemployment Insurance Benefit Payments](Unemployment-Insurance-Benefit-Payments) - county-level payment totals
-* Multiple bases
+* Multi-level
   * Shapefiles
   * Areas
 * Unclear/missing location data
   * [Medicaid Vendor Payments](Medicaid-Payments-Vendor) - need a table associating vendor number with address (which should be possible to get?)
   * [Unemployment Compensation Fund Status Benefits](Unemployment-Compensation-Fund-Status-Benefits) - need to get county level statistics, which is probably a different table.
 
-Data sources to be acquired:
+Data sources to be acquired (i.e., in progress, scheduled, or under consideration):
+* Medical facilities
+* Childcare deserts
 * [High school Football statistics](High-School-Football) - lower priority because this year's information isn't likely to be that useful given COVID.
 * DOT Vehicle traffic statistics
 * ??? I can't remember the rest...
