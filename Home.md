@@ -4,7 +4,7 @@ We've got a brainstorming list [here](Data-Sources-Brainstorming) and a list of 
 
 A template for documenting new data sources is available [here](Data-Sources-(raw))
 
-Data sources acquired so far:
+**Data sources** acquired so far:
 * Latitude/Longitude and/or address level
   * [Assisted Living Facilities](Assisted-Living-Facilities)
   * [Childcare Facilities](Childcare-Facilities)
