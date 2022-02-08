@@ -15,15 +15,15 @@ Data sources acquired so far:
   * [Liquor Stores](Liquor-Stores)
   * [Registered Retirement Facilities](Registered-Retirement-Facilities) - mailing address may not be actual location of the facility
   * [School Building Directory](School-Building-Directory) - has district but also has physical location and mailing address
-* Zip code and/or address level data
+* Zip code and/or address level
   * ZIP Codes Business Patterns (ZBP)
-* School District
+* School District level
   * [School Building Directory](School-Building-Directory) - has district but also has physical location and mailing address
   * [School District Revenues](School-District-Revenues) by district name/number/aea
-* City level data
+* City level
   * [City Budget Expenditures](City-Budget-Expenditures)
   * [City Budget Revenue](City-Budget-Revenue)
-* County level data
+* County level
   * Child Abuse - data also has dhs service area and judicial district, but county seems to be the smallest geographic unit
     * [Child Abuse Occurrences](Child-Abuse-Occurrences) 
     * [Child Abuse Victims](Child-Abuse-Victims) 
