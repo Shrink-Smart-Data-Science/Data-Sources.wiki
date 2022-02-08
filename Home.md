@@ -56,3 +56,24 @@ Data sources to be acquired (i.e., in progress, scheduled, or under consideratio
 * [High school Football statistics](High-School-Football) - lower priority because this year's information isn't likely to be that useful given COVID.
 * DOT Vehicle traffic statistics
 * ??? I can't remember the rest...
+
+
+***
+
+**Indexes**
+
+Each link below contains metadata for city-level indexes created from the raw/clean datasets.
+* Population
+* Index of Relative Rurality
+* American Community Survey (ACS), Iowa
+* Public Schools
+* Housing
+* Jobs
+* ZIP Codes Business Patterns (ZBP)
+* Expenditures
+* Revenue
+* Childcare
+* Retirement
+* Assisted Living
+* Family Investment Program
+* Change of Base multipliers 
