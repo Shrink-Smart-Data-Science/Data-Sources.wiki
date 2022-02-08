@@ -39,9 +39,13 @@ Data sources acquired so far:
     * [Child Welfare Assessments](Child-Welfare-Assessments)
   * [Family Investment Program](Family-Investment-Program)
   * [Food Assistance Program Statistics](Food-Assistance-Program-Statistics)
+  * Index of Relative Rurality
   * [Medicaid Payments](Medicaid-Payments-County)
   * [Quarterly Retail Sales Tax](Quarterly-Retail-Sales-Tax)
   * [Unemployment Insurance Benefit Payments](Unemployment-Insurance-Benefit-Payments) - county-level payment totals
+* Multiple bases
+  * Shapefiles
+  * Areas
 * Unclear/missing location data
   * [Medicaid Vendor Payments](Medicaid-Payments-Vendor) - need a table associating vendor number with address (which should be possible to get?)
   * [Unemployment Compensation Fund Status Benefits](Unemployment-Compensation-Fund-Status-Benefits) - need to get county level statistics, which is probably a different table.
