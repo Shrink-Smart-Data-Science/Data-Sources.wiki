@@ -27,6 +27,7 @@ Data sources acquired so far:
   * Property Tax Rates
   * Rentals (median)
   * Taxable & TIF Valuations by Class
+  * `homes_data` - is this childcare related?
 * School District level
   * Enrollment, detailed statistics
   * Iowa Statewide Assessment of Student Progress (ISASP)
@@ -47,6 +48,7 @@ Data sources acquired so far:
   * Shapefiles
   * Areas
 * Unclear/missing location data
+  * Assessed Property Values
   * [Medicaid Vendor Payments](Medicaid-Payments-Vendor) - need a table associating vendor number with address (which should be possible to get?)
   * [Unemployment Compensation Fund Status Benefits](Unemployment-Compensation-Fund-Status-Benefits) - need to get county level statistics, which is probably a different table.
 
