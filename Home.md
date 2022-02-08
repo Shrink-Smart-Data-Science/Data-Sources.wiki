@@ -17,12 +17,18 @@ Data sources acquired so far:
   * [School Building Directory](School-Building-Directory) - has district but also has physical location and mailing address
 * Zip code and/or address level
   * ZIP Codes Business Patterns (ZBP)
-* School District level
-  * [School Building Directory](School-Building-Directory) - has district but also has physical location and mailing address
-  * [School District Revenues](School-District-Revenues) by district name/number/aea
 * City level
-  * [City Budget Expenditures](City-Budget-Expenditures)
-  * [City Budget Revenue](City-Budget-Revenue)
+  * American Community Survey (ACS), Iowa — select variables
+  * [Budget Expenditures](City-Budget-Expenditures)
+  * [Budget Revenue](City-Budget-Revenue)
+  * Centroids
+  * Home Values (median)
+  * Population
+  * Property Tax Rates
+  * Rentals (median)
+  * Taxable & TIF Valuations by Class
+* School District level
+  * [School District Revenues](School-District-Revenues) by district name/number/aea
 * County level
   * Child Abuse - data also has dhs service area and judicial district, but county seems to be the smallest geographic unit
     * [Child Abuse Occurrences](Child-Abuse-Occurrences) 
