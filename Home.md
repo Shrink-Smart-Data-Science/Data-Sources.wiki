@@ -28,7 +28,10 @@ Data sources acquired so far:
   * Rentals (median)
   * Taxable & TIF Valuations by Class
 * School District level
-  * [School District Revenues](School-District-Revenues) by district name/number/aea
+  * Enrollment, detailed statistics
+  * Iowa Statewide Assessment of Student Progress (ISASP)
+  * School District — select variables (i.e., revenue, expenditures, pupil/teacher ratio)
+    * [School District Revenues](School-District-Revenues) by district name/number/aea
 * County level
   * Child Abuse - data also has dhs service area and judicial district, but county seems to be the smallest geographic unit
     * [Child Abuse Occurrences](Child-Abuse-Occurrences) 
