@@ -5,16 +5,18 @@ We've got a brainstorming list [here](Data-Sources-Brainstorming) and a list of 
 A template for documenting new data sources is available [here](Data-Sources-(raw))
 
 Data sources acquired so far:
-* Latitude/Longitude
-  * [Physical and Cultural Geographic Features](Physical-and-Cultural-Geographic-Features) - landmarks, churches, etc. (not complete)
-    * [Post Offices](Post-Offices)
-  * [Childcare Facilities](Childcare-Facilities)
-* Zip code and/or address level data
+* Latitude/Longitude and/or address level
   * [Assisted Living Facilities](Assisted-Living-Facilities)
+  * [Childcare Facilities](Childcare-Facilities)
   * [Fire Department Census](Fire-Department-Census)
+  * [Landmarks](Physical-and-Cultural-Geographic-Features) (e.g., physical and cultural geographic features) — GNIS
+    * [Post Offices](Post-Offices)
+  * Landmarks (e.g., health establishments, senior facilities) — Google
   * [Liquor Stores](Liquor-Stores)
   * [Registered Retirement Facilities](Registered-Retirement-Facilities) - mailing address may not be actual location of the facility
   * [School Building Directory](School-Building-Directory) - has district but also has physical location and mailing address
+* Zip code and/or address level data
+  * ZIP Codes Business Patterns (ZBP)
 * School District
   * [School Building Directory](School-Building-Directory) - has district but also has physical location and mailing address
   * [School District Revenues](School-District-Revenues) by district name/number/aea
