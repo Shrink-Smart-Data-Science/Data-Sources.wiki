@@ -11,7 +11,7 @@ School District, selected statistics
 
 School District, selected statistics (clean)
 
-* Source: https://nces.ed.gov/ccd/elsi/tablegenerator.aspx
+* Source: dataset above
 * Columns:
 * Temporal information within the data: same as above
 * Cleaning operations
