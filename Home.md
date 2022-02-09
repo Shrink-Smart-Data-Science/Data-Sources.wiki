@@ -22,10 +22,10 @@ A template for documenting new data sources is available [here](Data-Sources-(ra
   * [American Community Survey](American-Community-Survey) (ACS), Iowa — select variables
   * [Budget Expenditures](City-Budget-Expenditures)
   * [Budget Revenue](City-Budget-Revenue)
+  * `homes_data` [Wiki page to be created]
   * Home Values (median)
   * Property Tax Rates
   * Taxable & TIF Valuations by Class
-  * `homes_data` [Wiki page to be created]
 * School District level
   * Enrollment breakdown
   * Iowa Statewide Assessment of Student Progress (ISASP)
