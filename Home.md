@@ -27,7 +27,7 @@ A template for documenting new data sources is available [here](Data-Sources-(ra
   * Property Tax Rates
   * Taxable & TIF Valuations by Class
 * School District level
-  * [Enrollment](Enrollment) breakdown
+  * [Enrollment](Enrollment)
   * [Iowa Statewide Assessment of Student Progress (ISASP)](Iowa-Statewide-Assessment-of-Student-Progress-(ISASP))
   * [Selected statistics](School-District,-selected-statistics) (i.e., revenue breakdown, expenditures breakdown, pupil/teacher ratio) (Source: NCES)
   * [School District Revenues](School-District-Revenues) by district name/number/aea (Source: Iowa DOM)
