@@ -25,7 +25,7 @@ A template for documenting new data sources is available [here](Data-Sources-(ra
   * Home Values (median)
   * Property Tax Rates
   * Taxable & TIF Valuations by Class
-  * `homes_data` - is this childcare related?
+  * `homes_data` [Wiki page to be created]
 * School District level
   * Enrollment, detailed statistics
   * Iowa Statewide Assessment of Student Progress (ISASP)
@@ -47,7 +47,7 @@ A template for documenting new data sources is available [here](Data-Sources-(ra
   * [Population](Population)
   * Shapefiles
 * Unclear/missing location data
-  * Assessed Property Values
+  * Assessed Property Values [Wiki page to be created]
   * [Medicaid Vendor Payments](Medicaid-Payments-Vendor) - need a table associating vendor number with address (which should be possible to get?)
   * [Unemployment Compensation Fund Status Benefits](Unemployment-Compensation-Fund-Status-Benefits) - need to get county level statistics, which is probably a different table.
 
