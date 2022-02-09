@@ -84,3 +84,4 @@ American Community Service (Clean)
   * Dataset-wide replacement of flags -666666666, -888888888, and -999999999 to `NA`
   * Divided "incomeHH" by 12 to turn into monthly
   * Divided "higherEd", "workAdults", and "unemployment" by 100 to turn into percentages
+* Saved in MySQL as `acs_clean`
