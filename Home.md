@@ -44,7 +44,7 @@ A template for documenting new data sources is available [here](Data-Sources-(ra
   * [Medicaid Payments](Medicaid-Payments-County)
   * [Quarterly Retail Sales Tax](Quarterly-Retail-Sales-Tax)
   * [Unemployment Insurance Benefit Payments](Unemployment-Insurance-Benefit-Payments) - county-level payment totals
-* Multi-level
+* Multiple levels
   * Shapefiles
   * Areas
 * Unclear/missing location data
