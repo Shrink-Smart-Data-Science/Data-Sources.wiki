@@ -4,7 +4,7 @@ Iowa Statewide Assessment of Student Progress (ISASP)
 * Columns:
   * year (chr)
   * District (chr)
-  * Grade X_ELA_Total Tested for X in {3, 4, 5, 6, 7, 8, 10, 11}
+  * Grade x_ELA_Total Tested for x in {3, 4, 5, 6, 7, 8, 10, 11}
   * Grade 3_ELA_Proficient
   * Grade 3_ELA_Percentage Proficient
   * Grade 3_Math_Total Tested
