@@ -30,7 +30,7 @@ School District, selected statistics
 * Temporal information within the data: 
   * Oldest school year: 1996-97
   * Most recent school year: 2019-20
-* Saved in MySQL as
+* Saved in MySQL as `school_stats_elsi`
 * API Source: N/A, specified variables manually in table generator GUI
 * *Data last updated on Sep 20, 2021*
 
@@ -51,4 +51,4 @@ School District, selected statistics (clean)
   * Total Expenditures (TOTALEXP) per Pupil (num)
 * Temporal information within the data: same as above
 * Cleaning operation: transformed dataset above from wide to long format
-* Saved in MySQL as
+* Saved in MySQL as `school_stats_elsi_clean`
