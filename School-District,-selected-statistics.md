@@ -41,7 +41,7 @@ School District, selected statistics (clean)
 * Source: dataset above
 * Columns:
   * year (chr)
-  * GEOID_S (chr)
+  * GEOID_S (chr) (i.e., UNSDLEA, the current unified school district local education agency code)
   * Total Students All Grades (Excludes AE) (num)
   * Pupil/Teacher Ratio (num)
   * Total Revenue - Local Sources (TLOCREV) per Pupil (num)
