@@ -4,12 +4,12 @@ Iowa Statewide Assessment of Student Progress (ISASP)
 * Columns:
   * year (chr)
   * District (chr) (i.e., Iowa school district code)
-  * "Grade X_ELA_Total Tested" for X in {3, 4, 5, 6, 7, 8, 10, 11}
-  * "Grade X_ELA_Proficient" for X in {3, 4, 5, 6, 7, 8, 10, 11}
-  * "Grade X_ELA_Percentage Proficient" for X in {3, 4, 5, 6, 7, 8, 10, 11}
-  * "Grade X_Math_Total Tested" for X in {3, 4, 5, 6, 7, 8, 10, 11}
-  * "Grade X_Math_Proficient" for X in {3, 4, 5, 6, 7, 8, 10, 11}
-  * "Grade X_Math_Percentage Proficient" for X in {3, 4, 5, 6, 7, 8, 10, 11}
+  * "Grade X_ELA_Total Tested" (chr) for X in {3, 4, 5, 6, 7, 8, 10, 11}
+  * "Grade X_ELA_Proficient" (chr) for X in {3, 4, 5, 6, 7, 8, 10, 11}
+  * "Grade X_ELA_Percentage Proficient" (chr) for X in {3, 4, 5, 6, 7, 8, 10, 11}
+  * "Grade X_Math_Total Tested" (chr) for X in {3, 4, 5, 6, 7, 8, 10, 11}
+  * "Grade X_Math_Proficient" (chr) for X in {3, 4, 5, 6, 7, 8, 10, 11}
+  * "Grade X_Math_Percentage Proficient" (chr) for X in {3, 4, 5, 6, 7, 8, 10, 11}
 * Temporal information within the data:
   * Oldest school year: 2002-03
   * Most recent school year: 2018-19
