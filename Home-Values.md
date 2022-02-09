@@ -30,7 +30,7 @@ Home Values
 
 Home Values (clean)
 
-* Note: minor data cleaning still in progress (02/09/2022)*
+*Note: minor data cleaning still in progress (02/09/2022)*
 
 * Source: dataset above
 * Columns:
