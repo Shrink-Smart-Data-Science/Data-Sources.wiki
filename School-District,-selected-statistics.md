@@ -40,6 +40,15 @@ School District, selected statistics (clean)
 
 * Source: dataset above
 * Columns:
+  * year (chr)
+  * GEOID_S (chr)
+  * Total Students All Grades (Excludes AE) (num)
+  * Pupil/Teacher Ratio (num)
+  * Total Revenue - Local Sources (TLOCREV) per Pupil (num)
+  * Total Revenue (TOTALREV) per Pupil (num)
+  * Total Current Expenditures (TCURELSC) per Pupil (num)
+  * Total Current Expenditures - Instruction (TCURINST) per Pupil (num)
+  * Total Expenditures (TOTALEXP) per Pupil (num)
 * Temporal information within the data: same as above
-* Cleaning operations
+* Cleaning operation: transformed dataset above from wide to long format
 * Saved in MySQL as
