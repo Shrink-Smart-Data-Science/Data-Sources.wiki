@@ -23,7 +23,6 @@ A template for documenting new data sources is available [here](Data-Sources-(ra
   * [Budget Revenue](City-Budget-Revenue)
   * Centroids
   * Home Values (median)
-  * Population
   * Property Tax Rates
   * Rentals (median)
   * Taxable & TIF Valuations by Class
@@ -45,8 +44,9 @@ A template for documenting new data sources is available [here](Data-Sources-(ra
   * [Quarterly Retail Sales Tax](Quarterly-Retail-Sales-Tax)
   * [Unemployment Insurance Benefit Payments](Unemployment-Insurance-Benefit-Payments) - county-level payment totals
 * Multiple levels
+  * Areas (of geopolitical regions)
+  * Population
   * Shapefiles
-  * Areas
 * Unclear/missing location data
   * Assessed Property Values
   * [Medicaid Vendor Payments](Medicaid-Payments-Vendor) - need a table associating vendor number with address (which should be possible to get?)
