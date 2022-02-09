@@ -65,7 +65,7 @@ American Community Service (ACS)
 
 American Community Service (Clean)
 
-* Source: same as above
+* Source: the dataset above
 * Columns:
   * GEOID_P (chr)
   * year (num)
