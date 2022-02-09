@@ -3,6 +3,8 @@ Home Values
 *Large (+50MB) dataset*
 
 * Source: https://www.zillow.com/research/data/
+  * Data Type: ZHVI All Homes (SRF, Condo/Co-op) Time Series, Smoothed, Seasonally Adjusted($)
+  * Geography: City
 * Columns:
   * RegionID
   * SizeRank
@@ -21,8 +23,8 @@ Home Values
   * Oldest date: 2000-01-31
   * Most recent date: 2021-12-31
 * Saved in MySQL as `homeValues`
-* API Source: N/A, downloaded from "Source" using 
-* *Data last updated on [ ]*
+* API Source: N/A, download link is https://files.zillowstatic.com/research/public_csvs/zhvi/City_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv?
+* *Data last updated on February 9, 2022*
 
 ***
 
