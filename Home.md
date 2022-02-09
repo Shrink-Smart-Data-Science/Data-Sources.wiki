@@ -24,7 +24,6 @@ A template for documenting new data sources is available [here](Data-Sources-(ra
   * Centroids
   * Home Values (median)
   * Property Tax Rates
-  * Rentals (median)
   * Taxable & TIF Valuations by Class
   * `homes_data` - is this childcare related?
 * School District level
