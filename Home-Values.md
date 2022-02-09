@@ -1,6 +1,6 @@
 Home Values
 
-*Large (+50MB) dataset*
+*Large (20MB) dataset*
 
 * Source: https://www.zillow.com/research/data/
   * Data Type: ZHVI All Homes (SRF, Condo/Co-op) Time Series, Smoothed, Seasonally Adjusted($)
