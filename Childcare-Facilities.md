@@ -30,7 +30,7 @@ Childcare Facilities
 Childcare Facilities (Clean)
 
 * Sources:
-  * The above dataset
+  * The dataset above
   * https://childcarecenter.us/ for some missing capacity numbers
 * Columns:
   * id (num)
@@ -63,7 +63,7 @@ Childcare Facilities (Clean)
 
 Childcare Facilities (Imputed)
 
-* Source: the above dataset
+* Source: the dataset above
 * Imputed columns:
   * capacity: any `NA` entries remaining were imputed with mean response of gaussian additive model on log population
 * Saved in MySQL as `childcare_facilities_clean_imp`
