@@ -18,7 +18,7 @@ A template for documenting new data sources is available [here](Data-Sources-(ra
 * Zip code level
   * ZIP Codes Business Patterns (ZBP)
 * City level
-  * [American Community Survey (ACS)](American-Community-Survey), Iowa — select variables
+  * [American Community Survey](American-Community-Survey) (ACS), Iowa — select variables
   * [Budget Expenditures](City-Budget-Expenditures)
   * [Budget Revenue](City-Budget-Revenue)
   * Centroids
