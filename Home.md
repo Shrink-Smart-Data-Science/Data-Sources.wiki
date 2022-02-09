@@ -23,7 +23,7 @@ A template for documenting new data sources is available [here](Data-Sources-(ra
   * [Budget Expenditures](City-Budget-Expenditures)
   * [Budget Revenue](City-Budget-Revenue)
   * `homes_data` [Wiki page to be created]
-  * Home Values (median)
+  * Home Values
   * Property Tax Rates
   * Taxable & TIF Valuations by Class
 * School District level
