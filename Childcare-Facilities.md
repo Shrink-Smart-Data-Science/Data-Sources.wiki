@@ -64,6 +64,7 @@ Childcare Facilities (Clean)
 Childcare Facilities (Imputed)
 
 * Source: the dataset above
+* Columns: same as above
 * Imputed columns:
   * capacity: any `NA` entries remaining were imputed with mean response of gaussian additive model on log population
 * Saved in MySQL as `childcare_facilities_clean_imp`
