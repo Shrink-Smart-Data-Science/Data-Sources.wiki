@@ -30,7 +30,7 @@ School District, selected statistics
 * Temporal information within the data: 
   * Oldest school year: 1996-97
   * Most recent school year: 2019-20
-* Saved in MySQL as `school_stats_elsi`
+* Not saved in MySQL since some column names are too long
 * API Source: N/A, specified variables manually in table generator GUI
 * *Data last updated on Sep 20, 2021*
 
