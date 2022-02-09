@@ -22,7 +22,7 @@ Home Values
 * Temporal information within the data:
   * Oldest date: 2000-01-31
   * Most recent date: 2021-12-31
-* Saved in MySQL as `homeValues`
+* Saved in MySQL as `homeValues_zillow`
 * API Source: N/A, download link is https://files.zillowstatic.com/research/public_csvs/zhvi/City_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv
 * *Data last updated on February 9, 2022*
 
@@ -47,4 +47,4 @@ Home Values (clean)
   * Separated "date" into "year", "month", and "day"
   * Renamed "place" = "RegionName"
   * Appended unique identifier GEOID_P based on city names
-* Saved in MySQL as `homeValues_clean`
+* Saved in MySQL as `homeValues_zillow_clean`
