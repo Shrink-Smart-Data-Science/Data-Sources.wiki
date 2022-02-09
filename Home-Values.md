@@ -23,7 +23,7 @@ Home Values
   * Oldest date: 2000-01-31
   * Most recent date: 2021-12-31
 * Saved in MySQL as `homeValues`
-* API Source: N/A, download link is https://files.zillowstatic.com/research/public_csvs/zhvi/City_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv?
+* API Source: N/A, download link is https://files.zillowstatic.com/research/public_csvs/zhvi/City_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv
 * *Data last updated on February 9, 2022*
 
 ***
