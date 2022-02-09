@@ -3,7 +3,7 @@ Iowa Statewide Assessment of Student Progress (ISASP)
 * Source: https://educateiowa.gov/document-type/proficiency-district
 * Columns:
   * year (chr)
-  * District (chr)
+  * District (chr) (i.e., Iowa school district code)
   * "Grade X_ELA_Total Tested" for X in {3, 4, 5, 6, 7, 8, 10, 11}
   * "Grade X_ELA_Proficient" for X in {3, 4, 5, 6, 7, 8, 10, 11}
   * "Grade X_ELA_Percentage Proficient" for X in {3, 4, 5, 6, 7, 8, 10, 11}
