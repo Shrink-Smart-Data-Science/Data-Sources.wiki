@@ -34,5 +34,5 @@ Iowa Statewide Assessment of Student Progress (ISASP) (clean)
 * Temporal information within the data: same as above
 * Cleaning operations:
   * Changed the school district unique identifier from the one maintained by Iowa ("District") to the national one ("GEOID_S")
-  * Replaced entries "Small Cell Size" with NA
+  * Performance stats are numeric (i.e., replaced entries "Small Cell Size" with NA)
 * Saved in MySQL as `ISASP_clean`
