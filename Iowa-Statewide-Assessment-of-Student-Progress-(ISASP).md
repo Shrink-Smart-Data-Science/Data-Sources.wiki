@@ -23,6 +23,16 @@ Iowa Statewide Assessment of Student Progress (ISASP) (clean)
 
 * Source: dataset above
 * Columns:
+  * year (chr)
+  * GEOID_S (chr) (i.e., UNSDLEA, the current unified school district local education agency code)
+  * "Grade X_ELA_Total Tested" (num)
+  * "Grade X_ELA_Proficient" (num)
+  * "Grade X_ELA_Percentage Proficient" (num)
+  * "Grade X_Math_Total Tested" (num)
+  * "Grade X_Math_Proficient" (num)
+  * "Grade X_Math_Percentage Proficient" (num)
 * Temporal information within the data: same as above
-* Cleaning operations
+* Cleaning operations:
+  * Changed the school district unique identifier from the one maintained by Iowa ("District") to the national one ("GEOID_S")
+  * Replaced entries "Small Cell Size" with NA
 * Saved in MySQL as `ISASP_clean`
