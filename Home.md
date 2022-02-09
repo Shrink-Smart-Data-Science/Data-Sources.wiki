@@ -45,7 +45,7 @@ A template for documenting new data sources is available [here](Data-Sources-(ra
   * [Unemployment Insurance Benefit Payments](Unemployment-Insurance-Benefit-Payments) - county-level payment totals
 * Multiple levels
   * Areas (of geopolitical regions in Iowa)
-  * Population
+  * [Population](Population)
   * Shapefiles
 * Unclear/missing location data
   * Assessed Property Values
