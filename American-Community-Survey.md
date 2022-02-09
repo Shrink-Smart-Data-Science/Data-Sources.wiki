@@ -16,8 +16,11 @@ American Community Service (ACS)
     * ACS 5-Year
       * B25105_001E: Estimate!!Median monthly housing costs
   * housing_units (num)
-    * 
+    * ACS 5-Year
+      * B25106_002E: Estimate!!Total!!Owner-occupied housing units
   * incomeHH (num)
+    * ACS 5-Year
+      * B19013_001E: Estimate!!Median household income in the past 12 months (in 2009 inflation-adjusted dollars)
   * newAdults (num)
   * ownerOcc (num)
   * rent (num)
