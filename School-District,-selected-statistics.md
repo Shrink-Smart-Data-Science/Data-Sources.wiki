@@ -2,9 +2,34 @@ School District, selected statistics
 
 * Source: https://nces.ed.gov/ccd/elsi/tablegenerator.aspx
 * Columns:
+  * "Agency ID - NCES Assigned [District] Latest available year"
+  * "Agency Name [District] 2019-20"
+  * ...
+  * "Agency Name [District] 1996-97"
+  * "Total Students All Grades (Excludes AE) [Public School] 2018-19"
+  * ...
+  * "Total Students All Grades (Excludes AE) [Public School] 1996-97"
+  * "Pupil/Teacher Ratio [Public School] 2018-19"
+  * ...
+  * "Pupil/Teacher Ratio [Public School] 1997-98" 
+  * "Total Revenue - Local Sources (TLOCREV) per Pupil (V33) [District Finance] 2017-18"
+  * ...
+  * "Total Revenue - Local Sources (TLOCREV) per Pupil (V33) [District Finance] 1997-98"
+  * "Total Revenue (TOTALREV) per Pupil (V33) [District Finance] 2017-18"
+  * ...
+  * "Total Revenue (TOTALREV) per Pupil (V33) [District Finance] 1996-97"
+  * "Total Current Expenditures (TCURELSC) per Pupil (V33) [District Finance] 2017-18"
+  * ...
+  * "Total Current Expenditures (TCURELSC) per Pupil (V33) [District Finance] 1996-97"
+  * "Total Current Expenditures - Instruction (TCURINST) per Pupil (V33) [District Finance] 2017-18"
+  * ...
+  * "Total Current Expenditures - Instruction (TCURINST) per Pupil (V33) [District Finance] 1997-98"
+  * "Total Expenditures (TOTALEXP) per Pupil (V33) [District Finance] 2017-18"
+  * ...
+  * "Total Expenditures (TOTALEXP) per Pupil (V33) [District Finance] 1996-97"
 * Temporal information within the data: 
   * Oldest school year: 1996-97
-  * Most recent school year: 2017-18
+  * Most recent school year: 2019-20
 * Saved in MySQL as
 * API Source: N/A, specified variables manually in table generator GUI
 * *Data last updated on Sep 20, 2021*
