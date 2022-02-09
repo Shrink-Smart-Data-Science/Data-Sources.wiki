@@ -26,4 +26,4 @@ Enrollment (clean)
 * Temporal information within the data: same as above
 * Cleaning operations
   * Changed the school district unique identifier from the one maintained by Iowa ("District") to the national one ("GEOID_S")
-* Saved in MySQL as `ISASP_clean`
+* Saved in MySQL as `enrollment_clean`
