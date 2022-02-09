@@ -3,7 +3,7 @@ American Community Service (ACS)
 
 * Source: https://www.census.gov/data/developers/data-sets/acs-5year.html
 * Columns:
-  * GEOID_P (chr)
+  * GEOID_P (chr) (i.e., place FIPS code)
   * year (num)
   * employment (num)
     * ACS 5-Year Data Profile
