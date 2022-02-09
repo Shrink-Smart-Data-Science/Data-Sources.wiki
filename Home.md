@@ -7,6 +7,7 @@ A template for documenting new data sources is available [here](Data-Sources-(ra
 **Data sources** acquired so far:
 * Latitude/Longitude and/or address level
   * [Assisted Living Facilities](Assisted-Living-Facilities)
+  * Centroids, place
   * [Childcare Facilities](Childcare-Facilities)
   * [Fire Department Census](Fire-Department-Census)
   * [Landmarks](Physical-and-Cultural-Geographic-Features) (e.g., physical and cultural geographic features) — GNIS
@@ -21,7 +22,6 @@ A template for documenting new data sources is available [here](Data-Sources-(ra
   * [American Community Survey](American-Community-Survey) (ACS), Iowa — select variables
   * [Budget Expenditures](City-Budget-Expenditures)
   * [Budget Revenue](City-Budget-Revenue)
-  * Centroids
   * Home Values (median)
   * Property Tax Rates
   * Taxable & TIF Valuations by Class
