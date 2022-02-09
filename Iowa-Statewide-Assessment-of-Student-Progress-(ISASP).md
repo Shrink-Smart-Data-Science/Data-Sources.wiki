@@ -14,8 +14,8 @@ Iowa Statewide Assessment of Student Progress (ISASP)
   * Oldest school year: 2002-03
   * Most recent school year: 2018-19
 * Saved in MySQL as `ISASP`
-* API Source:
-* *Data last updated on [ ]*
+* API Source: N/A, dataset is the aggregation of the excel files available at / downloaded from "Source"
+* *Data last updated on August 18, 2021*
 
 ***
 
