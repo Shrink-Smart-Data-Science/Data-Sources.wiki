@@ -29,7 +29,7 @@ A template for documenting new data sources is available [here](Data-Sources-(ra
 * School District level
   * [Enrollment](Enrollment)
   * [Iowa Statewide Assessment of Student Progress](Iowa-Statewide-Assessment-of-Student-Progress) (ISASP)
-  * [Selected statistics](School-District,-selected-statistics) (i.e., revenue breakdown, expenditures breakdown, pupil/teacher ratio) (Source: NCES)
+  * [Selected statistics](School-District,-selected-statistics) (Source: NCES)
   * [School District Revenues](School-District-Revenues) by district name/number/aea (Source: Iowa DOM)
 * County level
   * Child Abuse - data also has dhs service area and judicial district, but county seems to be the smallest geographic unit
