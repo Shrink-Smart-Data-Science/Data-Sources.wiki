@@ -10,9 +10,9 @@ A template for documenting new data sources is available [here](Data-Sources-(ra
   * [Centroids](Place-Centroids) (place)
   * [Childcare Facilities](Childcare-Facilities)
   * [Fire Department Census](Fire-Department-Census)
-  * [Landmarks](Physical-and-Cultural-Geographic-Features) (e.g., physical and cultural geographic features) — GNIS
+  * [Landmarks](Physical-and-Cultural-Geographic-Features) (e.g., physical and cultural geographic features) (Source: GNIS)
     * [Post Offices](Post-Offices)
-  * Landmarks (e.g., health establishments, senior facilities) — Google
+  * Landmarks (e.g., health establishments, senior facilities) (Source: Google)
   * [Liquor Stores](Liquor-Stores)
   * [Registered Retirement Facilities](Registered-Retirement-Facilities) - mailing address may not be actual location of the facility
   * [School Building Directory](School-Building-Directory) - has district but also has physical location and mailing address
