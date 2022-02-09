@@ -21,8 +21,8 @@ American Community Service (ACS)
   * incomeHH (num)
     * ACS 5-Year
       * B19013_001E: Estimate!!Median household income in the past 12 months (in 2009 inflation-adjusted dollars)
-  * newAdults (num) -- sum of all the variables below
-    * ACS 5-Year
+  * newAdults (num)
+    * ACS 5-Year, sum of the following:
       * B07001_037E: Estimate!!Total!!Moved within same county!!20 to 24 years
       * B07001_038E: Estimate!!Total!!Moved within same county!!25 to 29 years
       * B07001_039E: Estimate!!Total!!Moved within same county!!30 to 34 years
@@ -54,6 +54,9 @@ American Community Service (ACS)
     * ACS 5-Year Data Profile
       * DP03_0009PE: Percent!!Estimate!!EMPLOYMENT STATUS!!Civilian labor force!!Percent Unemployed
   * workAdults (num)
+    * ACS 5-Year Data Profile, sum of the following:
+      * DP05_0009PE:Percent!!Estimate!!SEX AND AGE!!Total population!!25 to 34 years
+      * DP05_0010PE: Percent!!Estimate!!SEX AND AGE!!Total population!!35 to 44 years
 * Temporal information within the data: 2009-2019
 * Saved in MySQL as `acs`
 
