@@ -69,7 +69,8 @@ Each link below contains metadata for city-level indexes created from the raw/cl
 * Index of Relative Rurality
 * American Community Survey (ACS), Iowa
 * Public Schools
-* Housing
+* Home values
+* Cost of living
 * Jobs
 * ZIP Codes Business Patterns (ZBP)
 * Expenditures
