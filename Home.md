@@ -47,7 +47,7 @@ A template for documenting new data sources is available [here](Data-Sources-(ra
   * [Population](Population)
   * Shapefiles
 * Unclear/missing location data
-  * Assessed Property Values [Wiki page to be created]
+  * `assessed_property_values` [Wiki page to be created]
   * [Medicaid Vendor Payments](Medicaid-Payments-Vendor) - need a table associating vendor number with address (which should be possible to get?)
   * [Unemployment Compensation Fund Status Benefits](Unemployment-Compensation-Fund-Status-Benefits) - need to get county level statistics, which is probably a different table.
 
