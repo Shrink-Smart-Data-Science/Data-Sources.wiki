@@ -29,8 +29,6 @@ Childcare Facilities
 
 Childcare Facilities (Clean)
 
-Clean version of aforementioned dataset.
-
 * Sources:
   * Same as above
   * https://childcarecenter.us/ for some missing capacity numbers
@@ -64,8 +62,6 @@ Clean version of aforementioned dataset.
 ***
 
 Childcare Facilities (Imputed)
-
-Same as clean version above except for data imputation.
 
 * Imputed columns:
   * capacity: any `NA` entries remaining were imputed with mean response of gaussian additive model on log population
