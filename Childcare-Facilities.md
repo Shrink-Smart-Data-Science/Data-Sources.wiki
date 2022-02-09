@@ -19,13 +19,17 @@ Childcare Facilities
   * PROVIDER CAPACITY (chr)
   * PROVIDER QRS RATING (num)
   * CCR&R WEBSITE (chr)
+* Temporal information within the data: N/A, dataset is listing of currently active facilities
 * Saved in MySQL as `childcare_facilities`
 * API Source: N/A, scraped data
+* *Data last updated on May 28, 2021*
 
 
 ***
 
 Childcare Facilities (Clean)
+
+Clean version of aforementioned dataset.
 
 * Sources:
   * Same as above
@@ -60,6 +64,8 @@ Childcare Facilities (Clean)
 ***
 
 Childcare Facilities (Imputed)
+
+Same as clean version above except for data imputation.
 
 * Imputed columns:
   * capacity: any `NA` entries remaining were imputed with mean response of gaussian additive model on log population
