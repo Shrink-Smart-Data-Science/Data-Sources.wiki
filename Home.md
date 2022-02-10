@@ -43,7 +43,7 @@ A template for documenting new data sources is available [here](Data-Sources-(ra
   * [Quarterly Retail Sales Tax](Quarterly-Retail-Sales-Tax)
   * [Unemployment Insurance Benefit Payments](Unemployment-Insurance-Benefit-Payments) - county-level payment totals
 * Multiple levels
-  * Areas (of geopolitical regions in Iowa)
+  * [Areas](Areas) (of geopolitical regions in Iowa)
   * [Population](Population)
   * [Shapefiles](Shapefiles)
   * Unique Identifiers (for each geopolitical region, e.g., place, zip, school district)
