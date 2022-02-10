@@ -30,3 +30,18 @@ Areas ("school district" *intersected with* "place")
 * *Data last updated: see [Shapefiles](Shapefiles)*
 
 ***
+
+Areas ("county" *intersected with* "place")
+
+* Source: see [Shapefiles](Shapefiles)
+* Columns:
+  * year (num)
+  * GEOID_P (chr) (i.e., place FIPS)
+  * place (chr)
+  * GEOID_C (chr) (i.e., county FIPS)
+  * county (chr)
+  * area (num)
+* Temporal information within the data: see [Shapefiles](Shapefiles)
+* Saved in MySQL as `area_countyPlace`
+* API Source: see [Shapefiles](Shapefiles)
+* *Data last updated: see [Shapefiles](Shapefiles)*
