@@ -39,3 +39,15 @@ Unique Identifiers (school)
 * *Data last updated: see [Shapefiles](Shapefiles)*
 
 ***
+
+Unique Identifiers (county)
+
+* Source: see [Shapefiles](Shapefiles)
+* Columns:
+  * year (num)
+  * GEOID_C (chr) (i.e., county FIPS)
+  * county (chr)
+* Temporal information within the data: time series corresponding to [Shapefiles](Shapefiles) years
+* Saved in MySQL as `keys_county`
+* API Source: see [Shapefiles](Shapefiles)
+* *Data last updated: see [Shapefiles](Shapefiles)*
