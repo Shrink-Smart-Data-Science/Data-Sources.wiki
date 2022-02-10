@@ -11,3 +11,22 @@ Areas ("zipcode" *intersected with* "place")
 * Saved in MySQL as `area_zipPlace`
 * API Source: see [Shapefiles](Shapefiles)
 * *Data last updated: see [Shapefiles](Shapefiles)*
+
+***
+
+Areas ("school district" *intersected with* "place")
+
+* Source: see [Shapefiles](Shapefiles)
+* Columns:
+  * year (num)
+  * GEOID_P (chr) (i.e., place FIPS)
+  * place (chr)
+  * GEOID_S (chr) (i.e., UNSDLEA, the current unified school district local education agency code)
+  * school (chr)
+  * area (num)
+* Temporal information within the data: see [Shapefiles](Shapefiles)
+* Saved in MySQL as `area_schoolPlace`
+* API Source: see [Shapefiles](Shapefiles)
+* *Data last updated: see [Shapefiles](Shapefiles)*
+
+***
