@@ -1,4 +1,4 @@
-Areas (zipcode *intersected with* place)
+Areas ("zipcode" *intersected with* "place")
 
 * Source:
 * Columns:
