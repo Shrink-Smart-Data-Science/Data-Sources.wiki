@@ -45,7 +45,7 @@ A template for documenting new data sources is available [here](Data-Sources-(ra
 * Multiple levels
   * Areas (of geopolitical regions in Iowa)
   * [Population](Population)
-  * Shapefiles
+  * [Shapefiles](Shapefiles)
   * Unique Identifiers (for each geopolitical region, e.g., place, zip, school district)
 * Unclear/missing location data
   * `assessed_property_values` [Wiki page to be created]
