@@ -10,4 +10,4 @@ Areas ("zipcode" *intersected with* "place")
 * Temporal information within the data: see [Shapefiles](Shapefiles)
 * Saved in MySQL as `area_zipPlace`
 * API Source: see [Shapefiles](Shapefiles)
-* *See [Shapefiles](Shapefiles) for last update date*
+* *Data last updated: see [Shapefiles](Shapefiles)*
