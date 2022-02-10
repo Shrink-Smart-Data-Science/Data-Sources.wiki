@@ -12,6 +12,19 @@ Unique Identifiers (place)
 
 ***
 
+Unique Identifiers (zip)
+
+* Source: see [Shapefiles](Shapefiles)
+* Columns:
+  * year (num)
+  * GEOID_Z (chr)  (i.e., Census 5-Digit ZIP Code Tabulation Area (ZCTA5))
+* Temporal information within the data: time series corresponding to [Shapefiles](Shapefiles) years
+* Saved in MySQL as `keys_zip`
+* API Source: see [Shapefiles](Shapefiles)
+* *Data last updated: see [Shapefiles](Shapefiles)*
+
+***
+
 Unique Identifiers (school)
 
 * Source: see [Shapefiles](Shapefiles)
