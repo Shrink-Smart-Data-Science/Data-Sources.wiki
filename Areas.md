@@ -1,4 +1,4 @@
-[Data set name]
+Areas (zipcode *intersected with* place)
 
 * Source:
 * Columns:
