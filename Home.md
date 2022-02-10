@@ -46,7 +46,7 @@ A template for documenting new data sources is available [here](Data-Sources-(ra
   * [Areas](Areas) (sq mi) of geopolitical regions in Iowa
   * [Population](Population)
   * [Shapefiles](Shapefiles)
-  * Unique Identifiers (for each geopolitical region, e.g., place, zip, school district)
+  * [Unique Identifiers](Unique-Identifiers) (for each geopolitical region, e.g., place, zip, school district)
 * Unclear/missing location data
   * `assessed_property_values` [Wiki page to be created]
   * [Medicaid Vendor Payments](Medicaid-Payments-Vendor) - need a table associating vendor number with address (which should be possible to get?)
