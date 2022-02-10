@@ -15,4 +15,6 @@ We used the Census Bureau TIGER/Line Shapefiles to obtain unique identifiers for
 * Temporal information within the data: 2007-2020
 * API Source: ftp://ftp2.census.gov/geo/tiger
 
-*The shapefiles are not in MySQL due to their multi-file nature. See [Unique Identifiers](Unique-Identifiers) or [Areas](Areas) if interested in a time series listing of geopolitical regions or areas created based on the aforementioned shapefiles, respectively.*
+The shapefiles are not in MySQL due to their multi-file nature. However, see
+* [Unique Identifiers](Unique-Identifiers) if interested in a time series listing of geopolitical region names and ids or
+* [Areas](Areas) if interested in a time series of areas created based on the foregoing shapefiles.
